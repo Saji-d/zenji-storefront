@@ -2,12 +2,12 @@
 
 <img src="assets/banner.svg" alt="ZENJI storefront banner" width="100%">
 
-<p><code>Anime streetwear storefront built as a frontend assessment: React 19, TypeScript and Vite</code></p>
+<p><code>Anime streetwear storefront: React 19, TypeScript and Vite</code></p>
 
 <p>
 <a href="https://zenji-webstore.vercel.app"><img src="https://img.shields.io/badge/LIVE%20DEMO-zenji--webstore.vercel.app-fb7185?style=for-the-badge&labelColor=0B0E1A" alt="Live demo"></a>
 <a href="https://github.com/Saji-d/zenji-storefront"><img src="https://img.shields.io/badge/SOURCE-GitHub-8B7CF6?style=for-the-badge&logo=github&logoColor=C084FC&labelColor=0B0E1A" alt="Source"></a>
-<img src="https://img.shields.io/badge/STATUS-Frontend%20assessment-6366F1?style=for-the-badge&labelColor=0B0E1A" alt="Status: frontend assessment">
+<img src="https://img.shields.io/badge/TYPE-Individual%20project-6366F1?style=for-the-badge&labelColor=0B0E1A" alt="Individual project">
 </p>
 
 <p>
@@ -21,7 +21,7 @@
 <img src="https://img.shields.io/badge/Vercel-0B0E1A?style=flat-square&logo=vercel&logoColor=8B7CF6" alt="Vercel">
 </p>
 
-<p><sub>Built as a technical assessment. Independent implementation, not affiliated with or endorsed by any company.</sub></p>
+<p><sub>An individual project, designed and built by Sajidur Rahman Sajid.</sub></p>
 
 <p>
 <a href="#-overview">Overview</a> · <a href="#-highlights">Highlights</a> · <a href="#-preview">Preview</a> · <a href="#-architecture">Architecture</a> · <a href="#-tech-stack">Tech Stack</a> · <a href="#-getting-started">Getting Started</a> · <a href="#-project-structure">Structure</a> · <a href="#-author">Author</a>
@@ -33,11 +33,11 @@
 
 ## ◈ Overview
 
-ZENJI is a limited-drop anime streetwear storefront: a campaign homepage, a shop, product pages, a lookbook, a cart and a wishlist. I built it as a frontend assessment, so the goal was craft and polish rather than a real commerce backend. It is a demo, not a live shop.
+ZENJI is a limited-drop anime streetwear storefront: a campaign homepage, a shop, product pages, a lookbook, a cart and a wishlist. It is my individual project, and the goal was craft and polish rather than a real commerce backend. It is a demo, not a live shop.
 
 > **Honest scope.** This is a frontend-only demo. There are no payments, accounts, orders or server. The cart and wishlist live in `localStorage`; the catalog is a small typed data file. Nothing leaves the browser.
 
-The design, copy voice and art direction are an original interpretation of the identity of [zenji.shop](https://zenji.shop), an Australian anime streetwear label. It is a study of how a drop-based brand could feel on the web and is not affiliated with or endorsed by ZENJI.
+The design, copy voice and art direction are my own interpretation of the identity of [zenji.shop](https://zenji.shop), an Australian anime streetwear label. It is a study of how a drop-based brand could feel on the web and is not affiliated with or endorsed by ZENJI.
 
 <img src="assets/divider.svg" width="100%" alt="">
 

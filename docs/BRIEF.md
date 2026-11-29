@@ -1,6 +1,6 @@
 # ZENJI — Design & Implementation Brief
 
-**One-page storefront · Frontend hiring assignment · September 2026**
+**One-page storefront · Individual project · September 2026**
 
 ---
 
@@ -88,7 +88,7 @@ Product accent hues (own artwork, own names): **Steel Blue** `#5f8dd3`, **Crimso
 
 | Choice | Why |
 |---|---|
-| **Vite 7 + React 19 + TypeScript** | Fast, modern, zero-config DX; standard for hiring-assignment frontends; typecheck via `tsc --noEmit`. |
+| **Vite 7 + React 19 + TypeScript** | Fast, modern, zero-config DX; standard for modern frontends; typecheck via `tsc --noEmit`. |
 | **No UI/CSS framework** | Plain hand-written CSS with custom properties = full control over the brand look, tiny bundle, no dependency debt. CSS Modules per component. |
 | **Context + `useReducer` for cart** | Canonical, dependency-free state; typed actions; `localStorage` sync in a `useEffect`. |
 | **Vite SVG components** | Product art as parameterised React SVG components (unique `useId` gradients) — original, crisp at any DPI, zero asset pipeline. |
